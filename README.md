@@ -1,39 +1,40 @@
-# AutoReplants
+# <img src="src/main/resources/assets/autoreplants/icon.png" width="32" height="32" alt=""> AutoReplants
 
-Automatically replants crops you break while holding a hoe, using matching seeds from your hotbar.
+AutoReplants is a client-side **Fabric** mod for Minecraft **26.1, 26.1.1, 26.1.2, 26.2, 26.3, and 26.4**. It automatically replants crops as you harvest them.
+
+[Download on Modrinth](https://modrinth.com/mod/autoreplants) · [GitHub Releases](https://github.com/Mxlted/AutoReplants/releases) · [Report an issue](https://github.com/Mxlted/AutoReplants/issues) · [MIT License](LICENSE)
 
 ## How It Works
 
-Hold a hoe in either hand and break a crop. AutoReplants uses matching seeds from your hotbar to replant the crop and restores your selected hotbar slot afterward.
+Hold a hoe in either hand and break a crop. AutoReplants uses matching seeds from your hotbar to replant it, then switches back to your original slot. By default, crops can be replanted at any growth stage.
 
-By default, crops can be replanted at any growth stage.
+No server installation is required. The planting spot must be within reach, and server rules can still prevent placement.
 
 ## Supported Crops
 
-- Wheat
-- Carrots
-- Potatoes
-- Beetroots
-- Nether wart
+- Wheat, carrots, potatoes, beetroots, and nether wart
 - Torchflowers, including fully grown flowers
-- Pitcher crops, including breaking either half
+- Pitcher crops, whether you break the upper or lower half
 
 ## Settings
 
-Install [Mod Menu](https://modrinth.com/mod/modmenu) and [Cloth Config](https://modrinth.com/mod/cloth-config) to access the settings screen. Both are optional.
+Use [Mod Menu](https://modrinth.com/mod/modmenu) and [Cloth Config](https://modrinth.com/mod/cloth-config) for in-game settings, or edit `config/autoreplants.json` while Minecraft is closed. Saved settings still apply if you remove either mod.
 
-| Setting | Default |
-|---------|---------|
-| Enabled | On |
-| Require a hoe | On |
-| Mature crops only | Off |
-| Replant delay | 2 ticks (adjustable from 0–10) |
-| Sneak to bypass | Off |
+| Setting | JSON key | Default |
+| --- | --- | --- |
+| Enabled | `enabled` | `true` |
+| Require a hoe | `requireHoe` | `true` |
+| Mature crops only | `matureOnly` | `false` |
+| Replant delay | `replantDelay` | `2` ticks (0–10) |
+| Sneak to bypass | `sneakBypass` | `false` |
 
-Enable **Sneak to bypass** to clear crops without replanting while sneaking.
+With **Sneak to bypass** enabled, hold sneak to clear a field without replanting.
 
-Settings are saved in `config/autoreplants.json` and remain active even if Mod Menu or Cloth Config is removed.
+## Build from Source
 
-## Compatibility
+Run the Gradle wrapper from the repository root with JDK 25.
 
-Client-side only. No server installation is required. Replanting respects normal interaction reach, and server rules can prevent placement.
+- **Windows** `.\gradlew.bat build`
+- **Linux and macOS** `sh gradlew build`
+
+The installable mod is `build/libs/autoreplants-<version>.jar`.
