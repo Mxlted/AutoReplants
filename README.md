@@ -1,6 +1,6 @@
 # <img src="src/main/resources/assets/autoreplants/icon.png" width="32" height="32" alt=""> AutoReplants
 
-AutoReplants is a client-side **Fabric** mod for Minecraft **26.1, 26.1.1, 26.1.2, 26.2, 26.3, and 26.4**. It automatically replants crops as you harvest them.
+AutoReplants is a client-side **Fabric** mod for Minecraft **26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, and 26.4.1**. It automatically replants crops as you harvest them.
 
 [Download on Modrinth](https://modrinth.com/mod/autoreplants) · [GitHub Releases](https://github.com/Mxlted/AutoReplants/releases) · [Report an issue](https://github.com/Mxlted/AutoReplants/issues) · [MIT License](LICENSE)
 
